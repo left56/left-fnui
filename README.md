@@ -1,4 +1,4 @@
-# 飞牛 UI
+# Left FNUI
 
 一个轻量的飞牛风格 React 组件库，附中文交互演示。适用于 React 18 及以上版本，提供 TypeScript 类型和独立样式文件。本项目为独立第三方项目，并非飞牛官方项目。
 
@@ -19,14 +19,14 @@ npm run build
 npm run preview
 ```
 
-组件库产物在 `dist/`，演示站点在 `demo-dist/`。可以运行 `npm pack` 生成安装包，或将此目录作为本地依赖安装：`npm install ../fnos-ui`。
+组件库产物在 `dist/`，演示站点在 `demo-dist/`。可以运行 `npm pack` 生成安装包，或将此目录作为本地依赖安装：`npm install ../left-fnui`。
 
 ## 在项目中使用
 
 ```tsx
 import { useState } from 'react';
-import { Button, Card, Input, Switch } from 'fnos-ui';
-import 'fnos-ui/style.css';
+import { Button, Card, Input, Switch } from 'left-fnui';
+import 'left-fnui/style.css';
 
 export function DeviceSettings() {
   const [name, setName] = useState('我的飞牛');
@@ -41,7 +41,7 @@ export function DeviceSettings() {
 }
 ```
 
-组件库需要宿主项目提供 `react` 和 `react-dom`。样式需单独导入一次。使用本地目录或打包安装前，请先在本仓库执行 `npm install` 和 `npm run build`；`npm pack` 生成的 `.tgz` 可以通过 `npm install /path/to/fnos-ui-0.1.0.tgz` 安装。
+组件库需要宿主项目提供 `react` 和 `react-dom`。样式需单独导入一次。使用本地目录或打包安装前，请先在本仓库执行 `npm install` 和 `npm run build`；`npm pack` 生成的 `.tgz` 可以通过 `npm install /path/to/left-fnui-0.1.0.tgz` 安装。
 
 ## 主题定制
 
