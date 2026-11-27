@@ -1,0 +1,14 @@
+.alma-snapshots/
+node_modules/
+dist/
+demo-dist/
+coverage/
+.cache/
+.vite/
+*.tsbuildinfo
+*.tgz
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
